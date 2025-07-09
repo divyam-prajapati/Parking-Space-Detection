@@ -6,6 +6,8 @@ import torchvision.transforms.functional as VF
 from torchvision.transforms import InterpolationMode
 from torch.utils.data import DataLoader
 
+import utils.transport
+import utils.session
 ADE_MEAN = np.array([123.675, 116.280, 103.530]) / 255
 ADE_STD = np.array([58.395, 57.120, 57.375]) / 255
 
