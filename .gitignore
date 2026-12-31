@@ -4,5 +4,4 @@ weights/
 test/
 *.pt
 *.pth
-config.bat
 node_modules
